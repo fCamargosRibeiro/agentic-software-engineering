@@ -1,0 +1,34 @@
+# IDEs e editores
+/.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+.#*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Configurações locais de agentes (podem conter permissões ou segredos)
+.claude/settings.local.json
+.claude/*.local.*
+CLAUDE.local.md
+.codex/
+
+# Segredos e ambiente
+.env
+.env.*
+*.pem
+*.key
+
+# Temporários e backups
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log
